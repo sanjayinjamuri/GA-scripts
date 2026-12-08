@@ -14,4 +14,12 @@ jobs:
       - name: creating files inside sanjay
         run: |
           cd sanjay
-          touch one.txt two.txt
+          touch one.txt two.txt 
+      - name: display the date
+        run: date
+
+      - name: display the present working dir
+        run: pwd
+
+      - name: display the files and dir
+        run: ls -lrth
