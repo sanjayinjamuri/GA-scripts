@@ -1,7 +1,7 @@
 
 name: creating a dir then files for data
 
-on: push
+on: workflow_dispatch
 
 jobs:
   creating_dir_and_files:
@@ -9,11 +9,11 @@ jobs:
 
     steps:
       - name: creating dir
-        run: mkdir sanjay
+        run: mkdir sahu
 
       - name: creating files inside sanjay
         run: |
-          cd sanjay
+          cd sahu
           touch one.txt two.txt 
       - name: display the date
         run: date
