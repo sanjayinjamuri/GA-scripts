@@ -1,0 +1,16 @@
+
+name: sanjay testing
+
+on:
+  push:
+
+jobs:
+  test-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hello display
+        run: echo "Hello KK FUNDA"
+
+      - name: Display the date
+        run: date
