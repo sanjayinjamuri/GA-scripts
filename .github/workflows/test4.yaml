@@ -11,7 +11,7 @@ jobs:
       - name: creating dir
         run: mkdir sahu
 
-      - name: creating files inside sanjay
+      - name: creating files inside sahu
         run: |
           cd sahu
           touch one.txt two.txt 
