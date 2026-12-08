@@ -1,0 +1,17 @@
+
+name: creating a dir then files for data
+
+on: push
+
+jobs:
+  creating_dir_and_files:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: creating dir
+        run: mkdir sanjay
+
+      - name: creating files inside sanjay
+        run: |
+          cd sanjay
+          touch one.txt two.txt
