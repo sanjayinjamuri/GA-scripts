@@ -12,10 +12,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Display the content of a file
-        run: cat devops.txt
-
-      - name: changing the permission
-        run: chmod +x commands.sh
-
-      - name: display the shell commands
-        run: ./commands.sh 
+        run: | 
+         cat devops.txt
+         chmod +x commands.sh
+         ./commands.sh 
