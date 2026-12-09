@@ -15,4 +15,4 @@ jobs:
         run: cat devops.txt
 
       - name: display the shell commands
-        run: ./commnads.sh 
+        run: ./commands.sh 
