@@ -13,3 +13,6 @@ jobs:
 
       - name: Display the content of a file
         run: cat devops.txt
+
+      - name: display the shell commands
+        run: ./commnads.sh 
