@@ -1,0 +1,11 @@
+name: File operations in github 
+
+on: push
+
+jobs:
+   files:
+     runs-on: ubuntu-latest
+     steps: 
+
+        - name: display the content of the a files
+          run: cat devops.txt   
