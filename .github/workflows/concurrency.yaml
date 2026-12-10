@@ -1,0 +1,17 @@
+name: Deployment Workflow
+
+on:
+  push:
+    branches: [ main ]
+
+concurrency:
+  group: deploy-main
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Deploying latest version"
+      - run: sleep 20
+      - run: echo "Deployment complete"
