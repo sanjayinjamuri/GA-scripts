@@ -1,32 +1,13 @@
-
-name: Multi OS Workflow
-
+name: Matrix Test
 on:
   workflow_dispatch:
 
 jobs:
-  ubuntu:
-    runs-on: ubuntu-latest
-
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
     steps:
-      - name: Display OS
-        run: echo "Running on Ubuntu"
-
-      - name: Check directory
-        run: pwd
-
-      - name: Check files
-        run: ls -l
-
-  windows:
-    runs-on: windows-latest
-
-    steps:
-      - name: Display OS
-        run: echo "Running on Windows"
-
-      - name: Check directory
-        run: pwd
-
-      - name: Check files
-        run: dir
+      - name: Print OS
+        run: echo "Running on ${{ matrix.os }}" 
