@@ -10,7 +10,7 @@ jobs:
       fail-fast: ture
       matrix:
         os: [ubuntu-latest, windows-latest]
-        images: [hello-world, alpine, kkdevops321]
+        images: [hello-world, alpine, kkdevops3210]
     steps:
       - name: Docker details
         run: docker info
