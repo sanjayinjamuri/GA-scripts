@@ -1,3 +1,5 @@
+name: trigger based on the filters 
+
 on:
   push:
     paths-ignore:
